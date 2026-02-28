@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Barber Genève - L'Équipe</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#c8a96f",
+            "background-light": "#f8f7f6",
+            "background-dark": "#0A0A0A", // Custom deep black requested
+            "card-dark": "#141414", // Custom card background
+            "text-cream": "#F5F5F0",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"],
+            "serif": ["Playfair Display", "serif"],
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    /* Custom scrollbar for webkit */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0A0A0A;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #333;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #c8a96f;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-text-cream font-display antialiased min-h-screen flex flex-col">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 bg-background-dark/95 backdrop-blur px-10 py-4">
+<div class="flex items-center gap-4 text-text-cream">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined !text-2xl">content_cut</span>
+</div>
+<h2 class="text-text-cream text-xl font-serif font-bold leading-tight tracking-wide">Barber Genève</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-text-cream hover:text-primary transition-colors text-sm font-medium leading-normal uppercase tracking-wider" href="services.html">Services</a>
+<a class="text-primary text-sm font-medium leading-normal uppercase tracking-wider" href="team.html">L'Équipe</a>
+<a class="text-text-cream hover:text-primary transition-colors text-sm font-medium leading-normal uppercase tracking-wider" href="gallery.html">Galerie</a>
+<a class="text-text-cream hover:text-primary transition-colors text-sm font-medium leading-normal uppercase tracking-wider" href="contact.html">Contact</a>
+</nav>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-sm h-10 px-6 bg-primary hover:bg-[#b0935d] transition-colors text-background-dark text-sm font-bold leading-normal tracking-wide uppercase">
+<span class="truncate">Réserver</span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<div class="relative h-[50vh] min-h-[400px] w-full bg-cover bg-center bg-no-repeat flex items-end justify-center pb-12" data-alt="Dark atmospheric barbershop interior with vintage chairs" style='background-image: linear-gradient(0deg, rgba(10, 10, 10, 1) 0%, rgba(10, 10, 10, 0.4) 50%, rgba(10, 10, 10, 0.2) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCTOZ_PoFC7LCUsMIL6eu13A8-xiT0Af18JlyETFCHW1rYhSabKhOafeQVUdrAybjU4umdMWzs8E7krM8UtYochum3-F99J2rln2J73aVoKKv1I78YducGdN63SLcoV4Q-HCGmQHztTau6wc1VRVBuYx7jt5aqDbhcyoWYgJEy37HBsNc81ioPsMjHfodvnoGucT1W-_Sn4rzz3LGE8-qgxmrLVDCfmDKzHpVojxk3omFgttaW_svyZs5TTsTbFefy9WnkkyZ8Xl0gD");'>
+<div class="container mx-auto px-6 text-center">
+<h1 class="font-serif text-4xl md:text-6xl text-text-cream font-bold mb-4 tracking-tight">NOS MAÎTRES BARBIERS</h1>
+<div class="h-1 w-24 bg-primary mx-auto rounded-full"></div>
+</div>
+</div>
+<!-- Intro & Stats -->
+<section class="py-16 px-6 bg-background-dark">
+<div class="max-w-4xl mx-auto text-center">
+<h2 class="text-3xl font-serif font-bold text-text-cream mb-12 tracking-wide uppercase">Une Équipe d'Exception</h2>
+<div class="flex flex-wrap justify-center gap-6">
+<div class="flex-1 min-w-[200px] max-w-[300px] bg-card-dark border border-white/5 p-6 rounded-lg shadow-lg hover:border-primary/30 transition-colors group">
+<span class="material-symbols-outlined text-primary text-4xl mb-3 group-hover:scale-110 transition-transform">groups</span>
+<p class="text-text-cream/60 text-sm font-medium uppercase tracking-widest mb-1">Barbiers Experts</p>
+<p class="text-primary text-4xl font-serif font-bold">8</p>
+</div>
+<div class="flex-1 min-w-[200px] max-w-[300px] bg-card-dark border border-white/5 p-6 rounded-lg shadow-lg hover:border-primary/30 transition-colors group">
+<span class="material-symbols-outlined text-primary text-4xl mb-3 group-hover:scale-110 transition-transform">workspace_premium</span>
+<p class="text-text-cream/60 text-sm font-medium uppercase tracking-widest mb-1">Expérience Moyenne</p>
+<p class="text-primary text-4xl font-serif font-bold">10 Ans</p>
+</div>
+</div>
+<p class="mt-12 text-text-cream/80 leading-relaxed max-w-2xl mx-auto">
+          Chaque membre de notre équipe est sélectionné pour sa maîtrise technique et sa passion pour l'art du barbier traditionnel. Nous allions savoir-faire ancestral et techniques modernes pour vous offrir une expérience unique à Genève.
+        </p>
+</div>
+</section>
+<!-- Team Grid -->
+<section class="py-12 px-6 bg-background-dark">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1: Alessandro -->
+<div class="group bg-card-dark rounded-xl overflow-hidden border border-white/5 hover:border-primary/50 transition-all duration-300 flex flex-col">
+<div class="aspect-[4/5] w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-card-dark to-transparent opacity-60 z-10"></div>
+<img alt="Alessandro Portrait" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="Portrait of a professional barber with tattoos" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrcOU-9kAsy-O4tCVB3QDCsM9BEVJmLpZXU6xXBtpdoVSkS0DsKSRIZZH-u0QmOpite-L2fXKIUlJ-Yrb2pVLFFS_rIBQWOHapHs8M-VptrQdm5RBSAoUjbzp7eTtsvnath17CcJzp4mvokhA5nSVy6fujJ6Bej4g7WE2M7_2BoeDCYJtzxrXpOg40MX52xYK35XQi9WP9lWvpSCTnvYcj3kWb8gzbnNdSo_tTyEWrGYLA-G3ngemqQoe0Z5UEXtOG4F-emHjWKGgj"/>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-primary font-serif italic text-lg">Maître Raseur</p>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-end mb-4">
+<h3 class="text-2xl font-serif font-bold text-text-cream">Alessandro</h3>
+<span class="text-sm text-text-cream/50 bg-white/5 px-2 py-1 rounded">12 ans d'exp.</span>
+</div>
+<div class="flex gap-2 mb-4 flex-wrap">
+<span class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1 rounded-full border border-primary/20">Rasage Traditionnel</span>
+<span class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1 rounded-full border border-primary/20">Soins Visage</span>
+</div>
+<p class="text-text-cream/70 text-sm mb-6 flex-grow leading-relaxed">Spécialiste du rasage à l'ancienne, Alessandro transforme un simple service en un véritable rituel de relaxation.</p>
+<div class="flex items-center gap-4 mt-auto">
+<a class="text-text-cream/50 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Instagram</span>
+<svg aria-hidden="true" class="size-5" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772 4.902 4.902 0 011.772-1.153c.636-.247 1.363-.416 2.427-.465 1.067-.047 1.409-.06 3.809-.06z" fill-rule="evenodd"></path></svg>
+</a>
+<button class="flex-1 bg-primary hover:bg-[#b0935d] text-background-dark font-bold py-2 px-4 rounded transition-colors text-sm uppercase tracking-wide">
+                  Réserver avec Alessandro
+                </button>
+</div>
+</div>
+</div>
+<!-- Card 2: Karim -->
+<div class="group bg-card-dark rounded-xl overflow-hidden border border-white/5 hover:border-primary/50 transition-all duration-300 flex flex-col">
+<div class="aspect-[4/5] w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-card-dark to-transparent opacity-60 z-10"></div>
+<img alt="Karim Portrait" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="Barber working on a client's hair with focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1W3PBFSnoG31PMzgCZ3lsj8HZeFeKq55EyqDZFM8lc-48bIQzp9qbBe1Qq6Bqp-fG4Xv6h_EVLIjHxfjlkUBhxn3oHGjiZBbIh3OEB_i51XOlStwg36Z_kIYYSYq_PUr4ZAVYGAyT_UhmgvyYVGujoMJRDtkY7T-6YR0SVFq6FdweuWVhpNdyGQ7MkkmWqWiR1R0Rxtdy94u4xh5W__xYrT5GEFP0kiVVdv5CwGl474Y7UaAiS3yLfpDhGmhy-HLsPQX3p3tQAVOG"/>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-primary font-serif italic text-lg">Expert Coupe</p>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-end mb-4">
+<h3 class="text-2xl font-serif font-bold text-text-cream">Karim</h3>
+<span class="text-sm text-text-cream/50 bg-white/5 px-2 py-1 rounded">8 ans d'exp.</span>
+</div>
+<div class="flex gap-2 mb-4 flex-wrap">
+<span class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1 rounded-full border border-primary/20">Fades</span>
+<span class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1 rounded-full border border-primary/20">Scissor Cut</span>
+</div>
+<p class="text-text-cream/70 text-sm mb-6 flex-grow leading-relaxed">Maître des dégradés américains et des coupes structurées. La précision est sa signature.</p>
+<div class="flex items-center gap-4 mt-auto">
+<a class="text-text-cream/50 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Instagram</span>
+<svg aria-hidden="true" class="size-5" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772 4.902 4.902 0 011.772-1.153c.636-.247 1.363-.416 2.427-.465 1.067-.047 1.409-.06 3.809-.06z" fill-rule="evenodd"></path></svg>
+</a>
+<button class="flex-1 bg-primary hover:bg-[#b0935d] text-background-dark font-bold py-2 px-4 rounded transition-colors text-sm uppercase tracking-wide">
+                  Réserver avec Karim
+                </button>
+</div>
+</div>
+</div>
+<!-- Card 3: Thomas -->
+<div class="group bg-card-dark rounded-xl overflow-hidden border border-white/5 hover:border-primary/50 transition-all duration-300 flex flex-col">
+<div class="aspect-[4/5] w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-card-dark to-transparent opacity-60 z-10"></div>
+<img alt="Thomas Portrait" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="Stylist adjusting hair with comb and scissors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjHnFHd6gxowQO0M-TrdACPqscacTGtUNQRe-n4A7YevnBqrMY5EWgcUasNa7LCSPKyAfsFD6FjRBKsME2o0gWElDgkks6aRpIm78yQPJqJoTGEFq4BL6dPsnI50JRb9v9hy14Oxm9Y0dba90aOb7FF74-b3-2DnkC_dii2z1kMkB0cnyNioEUFV3_4DV7CRp_xR_-SVGR_bcijkVP347nJXFTdNJy3HIWxtp-94uMOfMioTzWxh5rRCvbKLiQLN6Z5BWbGE8VFMlL"/>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-primary font-serif italic text-lg">Styliste Senior</p>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-end mb-4">
+<h3 class="text-2xl font-serif font-bold text-text-cream">Thomas</h3>
+<span class="text-sm text-text-cream/50 bg-white/5 px-2 py-1 rounded">15 ans d'exp.</span>
+</div>
+<div class="flex gap-2 mb-4 flex-wrap">
+<span class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1 rounded-full border border-primary/20">Visagisme</span>
+<span class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1 rounded-full border border-primary/20">Classique</span>
+</div>
+<p class="text-text-cream/70 text-sm mb-6 flex-grow leading-relaxed">Thomas excelle dans les coupes classiques revisitées. Il saura trouver le style parfait pour votre morphologie.</p>
+<div class="flex items-center gap-4 mt-auto">
+<a class="text-text-cream/50 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Instagram</span>
+<svg aria-hidden="true" class="size-5" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772 4.902 4.902 0 011.772-1.153c.636-.247 1.363-.416 2.427-.465 1.067-.047 1.409-.06 3.809-.06z" fill-rule="evenodd"></path></svg>
+</a>
+<button class="flex-1 bg-primary hover:bg-[#b0935d] text-background-dark font-bold py-2 px-4 rounded transition-colors text-sm uppercase tracking-wide">
+                  Réserver avec Thomas
+                </button>
+</div>
+</div>
+</div>
+<!-- Card 4: Youssef -->
+<div class="group bg-card-dark rounded-xl overflow-hidden border border-white/5 hover:border-primary/50 transition-all duration-300 flex flex-col">
+<div class="aspect-[4/5] w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-card-dark to-transparent opacity-60 z-10"></div>
+<img alt="Youssef Portrait" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="Barber trimming a beard with concentration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZtFCWQ28sIX76tdoi1qNpG-gyQe2TNyO9H5AwyQoXvXMQy0zYZZsJtHyLrBPgSOGpU0nhobtD9auRH1MYVGCWemjMwiJFnbRBTbjbxbp_yWMApfG0Pxlh9ysQMV0fXYf_YMq98uDXp9aNu1VGM8n6V7XxkBESpdXkWdSIKlu7i4dqpEwXkqCjAtMlDBZTw99Sk16tov10Pb73CnJ71PGY2Ey3EC8crBWsEb-LUAUI3eOqz9GfWFSSaKcbTnlGW6CYnAJrgmveC10n"/>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-primary font-serif italic text-lg">Spécialiste Barbe</p>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-end mb-4">
+<h3 class="text-2xl font-serif font-bold text-text-cream">Youssef</h3>
+<span class="text-sm text-text-cream/50 bg-white/5 px-2 py-1 rounded">7 ans d'exp.</span>
+</div>
+<div class="flex gap-2 mb-4 flex-wrap">
+<span class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1 rounded-full border border-primary/20">Taille Barbe</span>
+<span class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1 rounded-full border border-primary/20">Contour</span>
+</div>
+<p class="text-text-cream/70 text-sm mb-6 flex-grow leading-relaxed">Un véritable architecte du visage. Youssef sculpte votre barbe pour mettre en valeur vos traits.</p>
+<div class="flex items-center gap-4 mt-auto">
+<a class="text-text-cream/50 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Instagram</span>
+<svg aria-hidden="true" class="size-5" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772 4.902 4.902 0 011.772-1.153c.636-.247 1.363-.416 2.427-.465 1.067-.047 1.409-.06 3.809-.06z" fill-rule="evenodd"></path></svg>
+</a>
+<button class="flex-1 bg-primary hover:bg-[#b0935d] text-background-dark font-bold py-2 px-4 rounded transition-colors text-sm uppercase tracking-wide">
+                  Réserver avec Youssef
+                </button>
+</div>
+</div>
+</div>
+<!-- Card 5: Marco -->
+<div class="group bg-card-dark rounded-xl overflow-hidden border border-white/5 hover:border-primary/50 transition-all duration-300 flex flex-col">
+<div class="aspect-[4/5] w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-card-dark to-transparent opacity-60 z-10"></div>
+<img alt="Marco Portrait" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="Barber applying product to client hair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfAkrsMu-i_mMFLTHkqkHUU3ktO7qmo--CO52vLrfesMONTuWv3maf8Kq0wTAUaKhhc7ZsPD1ar0Fz4NnqzpXi6QiqK3wC7_bxn_9Ev-VX7nZHjsWFBDGf9spxRr9k1KciWZ4nDtSjg4v_tGEC_eAfgx5AYbwi6vHy9--Nw6VE1vzx_1AwUInSxkdAvbK8lXMCIJYno_L9WLJ6loEOVkZ_K829trC2tnE2xDA2TFcIlbkTP29LKHv2u6kCtNqSUrRl-S_hsN5LrvL5"/>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-primary font-serif italic text-lg">Barbier Senior</p>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-end mb-4">
+<h3 class="text-2xl font-serif font-bold text-text-cream">Marco</h3>
+<span class="text-sm text-text-cream/50 bg-white/5 px-2 py-1 rounded">11 ans d'exp.</span>
+</div>
+<div class="flex gap-2 mb-4 flex-wrap">
+<span class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1 rounded-full border border-primary/20">Style Italien</span>
+<span class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1 rounded-full border border-primary/20">Ciseaux</span>
+</div>
+<p class="text-text-cream/70 text-sm mb-6 flex-grow leading-relaxed">Formé à Rome, Marco apporte l'élégance italienne à Genève. Spécialiste des coupes aux ciseaux.</p>
+<div class="flex items-center gap-4 mt-auto">
+<a class="text-text-cream/50 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Instagram</span>
+<svg aria-hidden="true" class="size-5" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772 4.902 4.902 0 011.772-1.153c.636-.247 1.363-.416 2.427-.465 1.067-.047 1.409-.06 3.809-.06z" fill-rule="evenodd"></path></svg>
+</a>
+<button class="flex-1 bg-primary hover:bg-[#b0935d] text-background-dark font-bold py-2 px-4 rounded transition-colors text-sm uppercase tracking-wide">
+                  Réserver avec Marco
+                </button>
+</div>
+</div>
+</div>
+<!-- Card 6: Lucas -->
+<div class="group bg-card-dark rounded-xl overflow-hidden border border-white/5 hover:border-primary/50 transition-all duration-300 flex flex-col">
+<div class="aspect-[4/5] w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-card-dark to-transparent opacity-60 z-10"></div>
+<img alt="Lucas Portrait" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="Modern barber with stylish haircut" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk_EN2wRzrHm5jYSQ6j23SOli3QA99jhCNb15rIksAdgtStW5bS1AQAqlXL9pC_17ZZDIpVBt5n7lEtiWEKo55vlcni22EjA5GdATOttYMNJ6I9oC8gUmciHnp1WYOqQWZQcxjuKwh3IbYGLeRu5Hm6NEJw7QeiUE9hWk0Hf4hkre4sJQ1rOapXrhUYpkmtXnaa173LJFE3RaEIF3cDY0ShlzBvpAvIMqCYuMv9jfN1KAgKt4EtAR7U3dTuu7zkoMoqa5vACGWhtee"/>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-primary font-serif italic text-lg">Coloriste</p>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-end mb-4">
+<h3 class="text-2xl font-serif font-bold text-text-cream">Lucas</h3>
+<span class="text-sm text-text-cream/50 bg-white/5 px-2 py-1 rounded">5 ans d'exp.</span>
+</div>
+<div class="flex gap-2 mb-4 flex-wrap">
+<span class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1 rounded-full border border-primary/20">Coloration</span>
+<span class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1 rounded-full border border-primary/20">Tendances</span>
+</div>
+<p class="text-text-cream/70 text-sm mb-6 flex-grow leading-relaxed">Passionné par les tendances urbaines, Lucas est notre expert en colorations et décolorations.</p>
+<div class="flex items-center gap-4 mt-auto">
+<a class="text-text-cream/50 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Instagram</span>
+<svg aria-hidden="true" class="size-5" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772 4.902 4.902 0 011.772-1.153c.636-.247 1.363-.416 2.427-.465 1.067-.047 1.409-.06 3.809-.06z" fill-rule="evenodd"></path></svg>
+</a>
+<button class="flex-1 bg-primary hover:bg-[#b0935d] text-background-dark font-bold py-2 px-4 rounded transition-colors text-sm uppercase tracking-wide">
+                  Réserver avec Lucas
+                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Philosophy Section -->
+<section class="py-20 px-6 relative overflow-hidden" style="background-color: #0d0d0d;">
+<!-- Subtle texture overlay -->
+<div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAX6HYJHGLLOeDgEjH5GSXi2TpcpKbQyEj-2TFbF88H3mavwmZyYMVzDDLDUCYWEAAB4picOKLxPxaxRsvx86R_uhrlYjNutBcusHVdFm_ptMgyJ-CXTfSGp_T15apOvzTN_Xh8AmH6GeXuCSilSvMhw6zXB-o6zN8eEJwbBqhHKIYzV3k6b28mnN2-o915Lv1mRp3bbRHFuhYJup0JzO50j_lJefHee0aFCbGwAJn-9LHENoslblNZcs-dOArCKzFLNbtutj1knqTp');"></div>
+<div class="max-w-6xl mx-auto relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+<div class="flex flex-col items-center">
+<div class="size-16 rounded-full bg-primary/10 flex items-center justify-center border border-primary/30 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">history_edu</span>
+</div>
+<h3 class="text-xl font-serif font-bold text-text-cream uppercase tracking-widest mb-3">Tradition</h3>
+<p class="text-text-cream/60 leading-relaxed text-sm">Nous perpétuons les gestes ancestraux du barbier pour une expérience authentique et intemporelle.</p>
+</div>
+<div class="flex flex-col items-center">
+<div class="size-16 rounded-full bg-primary/10 flex items-center justify-center border border-primary/30 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">cut</span>
+</div>
+<h3 class="text-xl font-serif font-bold text-text-cream uppercase tracking-widest mb-3">Technique</h3>
+<p class="text-text-cream/60 leading-relaxed text-sm">Une maîtrise parfaite des outils et des méthodes de coupe, pour une précision chirurgicale.</p>
+</div>
+<div class="flex flex-col items-center">
+<div class="size-16 rounded-full bg-primary/10 flex items-center justify-center border border-primary/30 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">diamond</span>
+</div>
+<h3 class="text-xl font-serif font-bold text-text-cream uppercase tracking-widest mb-3">Excellence</h3>
+<p class="text-text-cream/60 leading-relaxed text-sm">Chaque détail compte. Nous visons la perfection dans l'accueil, le service et le résultat final.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking CTA -->
+<section class="py-24 px-6 bg-background-dark text-center">
+<h2 class="text-3xl md:text-5xl font-serif font-bold text-text-cream mb-8">Choisissez votre Barbier</h2>
+<p class="text-text-cream/60 mb-10 max-w-lg mx-auto">Réservez dès maintenant votre créneau pour une expérience de soin masculine incomparable.</p>
+<button class="inline-flex items-center justify-center h-14 px-10 bg-primary hover:bg-[#b0935d] text-background-dark font-bold text-lg rounded-sm transition-all transform hover:scale-105 uppercase tracking-widest shadow-lg shadow-primary/20">
+        Réserver en ligne
+      </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#050505] border-t border-white/5 pt-16 pb-8 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<!-- Logo & Desc -->
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 text-text-cream mb-6">
+<span class="material-symbols-outlined text-primary text-2xl">content_cut</span>
+<span class="text-lg font-serif font-bold tracking-wide">Barber Genève</span>
+</div>
+<p class="text-text-cream/50 text-sm leading-relaxed">L'excellence du barbier traditionnel au cœur de Genève. Une expérience de luxe pour l'homme moderne.</p>
+</div>
+<!-- Links -->
+<div>
+<h4 class="text-text-cream font-serif font-bold uppercase tracking-wider mb-6">Menu</h4>
+<ul class="space-y-3">
+<li><a class="text-text-cream/60 hover:text-primary transition-colors text-sm" href="services.html">Services</a></li>
+<li><a class="text-text-cream/60 hover:text-primary transition-colors text-sm" href="team.html">L'Équipe</a></li>
+<li><a class="text-text-cream/60 hover:text-primary transition-colors text-sm" href="gallery.html">Galerie</a></li>
+<li><a class="text-text-cream/60 hover:text-primary transition-colors text-sm" href="#">Carte Cadeau</a></li>
+</ul>
+</div>
+<!-- Contact -->
+<div>
+<h4 class="text-text-cream font-serif font-bold uppercase tracking-wider mb-6">Contact</h4>
+<ul class="space-y-3">
+<li class="flex items-start gap-3 text-text-cream/60 text-sm">
+<span class="material-symbols-outlined text-primary text-base mt-0.5">location_on</span>
+<span>Rue du Rhône 42<br/>1204 Genève, Suisse</span>
+</li>
+<li class="flex items-center gap-3 text-text-cream/60 text-sm">
+<span class="material-symbols-outlined text-primary text-base">call</span>
+<span>+41 22 123 45 67</span>
+</li>
+<li class="flex items-center gap-3 text-text-cream/60 text-sm">
+<span class="material-symbols-outlined text-primary text-base">mail</span>
+<span>contact@barbergeneve.ch</span>
+</li>
+</ul>
+</div>
+<!-- Hours -->
+<div>
+<h4 class="text-text-cream font-serif font-bold uppercase tracking-wider mb-6">Horaires</h4>
+<ul class="space-y-3 text-sm text-text-cream/60">
+<li class="flex justify-between"><span>Lundi - Vendredi</span> <span>09:00 - 19:00</span></li>
+<li class="flex justify-between"><span>Samedi</span> <span>09:00 - 18:00</span></li>
+<li class="flex justify-between"><span>Dimanche</span> <span class="text-primary">Fermé</span></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-text-cream/30 text-xs">© 2024 Barber Genève. Tous droits réservés.</p>
+<div class="flex gap-6">
+<a class="text-text-cream/30 hover:text-primary text-xs transition-colors" href="#">Mentions Légales</a>
+<a class="text-text-cream/30 hover:text-primary text-xs transition-colors" href="#">Politique de Confidentialité</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

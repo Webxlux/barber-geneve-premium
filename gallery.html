@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Barber Genève - Galerie Photo</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c8a96f",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#0A0A0A",
+                        "accent-dark": "#161513",
+                        "gold-hover": "#d4b87f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"],
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .masonry-grid {
+            column-count: 1;
+            column-gap: 1.5rem;
+        }
+        @media (min-width: 640px) {
+            .masonry-grid {
+                column-count: 2;
+            }
+        }
+        @media (min-width: 1024px) {
+            .masonry-grid {
+                column-count: 3;
+            }
+        }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display selection:bg-primary selection:text-black">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navbar -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 bg-background-dark/95 backdrop-blur-md px-6 py-4 lg:px-10">
+<div class="flex items-center gap-4 text-white">
+<div class="text-primary">
+<span class="material-symbols-outlined !text-3xl">content_cut</span>
+</div>
+<h2 class="text-white text-xl font-serif font-bold leading-tight tracking-tight">Barber Genève</h2>
+</div>
+<nav class="hidden lg:flex items-center gap-9">
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium leading-normal" href="services.html">Services</a>
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium leading-normal" href="team.html">L'Équipe</a>
+<a class="text-primary text-sm font-medium leading-normal" href="gallery.html">Galerie</a>
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium leading-normal" href="contact.html">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary hover:bg-gold-hover transition-colors text-background-dark text-sm font-bold leading-normal tracking-wide shadow-lg shadow-primary/20">
+<span class="truncate uppercase tracking-wider text-xs">Réserver</span>
+</button>
+<button class="lg:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-1 w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<!-- Hero Section -->
+<section class="flex flex-col items-center justify-center py-12 lg:py-20 text-center gap-4">
+<h1 class="text-white text-5xl lg:text-7xl font-serif font-black tracking-tight uppercase">Galerie</h1>
+<div class="h-1 w-24 bg-primary rounded-full mb-2"></div>
+<p class="text-slate-400 text-lg lg:text-xl font-light tracking-wide max-w-2xl">L'art du barbier en images. Découvrez l'atmosphère unique de notre salon et notre savoir-faire.</p>
+</section>
+<!-- Filters -->
+<section class="flex justify-center mb-12 overflow-x-auto pb-4 hide-scrollbar">
+<div class="flex gap-3 px-2">
+<button class="group flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary px-6 transition-all hover:scale-105 active:scale-95">
+<p class="text-background-dark text-sm font-bold leading-normal uppercase tracking-wide">Tous</p>
+</button>
+<button class="group flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full border border-white/10 bg-accent-dark px-6 transition-all hover:border-primary/50 hover:bg-white/5 active:scale-95">
+<p class="text-slate-300 text-sm font-medium leading-normal group-hover:text-white">Coupes</p>
+</button>
+<button class="group flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full border border-white/10 bg-accent-dark px-6 transition-all hover:border-primary/50 hover:bg-white/5 active:scale-95">
+<p class="text-slate-300 text-sm font-medium leading-normal group-hover:text-white">Rasage</p>
+</button>
+<button class="group flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full border border-white/10 bg-accent-dark px-6 transition-all hover:border-primary/50 hover:bg-white/5 active:scale-95">
+<p class="text-slate-300 text-sm font-medium leading-normal group-hover:text-white">Barbes</p>
+</button>
+<button class="group flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full border border-white/10 bg-accent-dark px-6 transition-all hover:border-primary/50 hover:bg-white/5 active:scale-95">
+<p class="text-slate-300 text-sm font-medium leading-normal group-hover:text-white">Avant/Après</p>
+</button>
+<button class="group flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full border border-white/10 bg-accent-dark px-6 transition-all hover:border-primary/50 hover:bg-white/5 active:scale-95">
+<p class="text-slate-300 text-sm font-medium leading-normal group-hover:text-white">Notre Shop</p>
+</button>
+</div>
+</section>
+<!-- Masonry Grid -->
+<div class="masonry-grid px-2">
+<!-- Item 1: Large Portrait -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer">
+<div class="w-full bg-slate-800 aspect-[3/4] relative overflow-hidden">
+<img alt="Close up of barber cutting hair with scissors" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Barber hands cutting hair with scissors close up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb8ElPBpMZtqGyW5x3loM9jLg8pD2pMbisCnLY4F0FQt68CdUhg97AfTpx_0hZ3sU8EWd4goxvm1gMWRUO_Arzm3tGP_WEkWVHmRhLVNUk-PFtX9jnBJzb2pUuz-FpM3Yf3AI4FwetWiYtVKuUXmPW5sw9IcYeNiIlE1mjLUIaeYYaXkV2AM95kaxhLbaMQv9RWPedxe14tTWiWYQHO_pP69l496I8fv38a2tYs9subigzy_slmM4uB66umlkisVedbQ8PQLsHYmQ4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div>
+<h3 class="text-white font-serif text-xl">Coupe Classique</h3>
+<p class="text-primary text-sm mt-1">Ciseaux &amp; Peigne</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2: Landscape -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer">
+<div class="w-full bg-slate-800 aspect-[4/3] relative overflow-hidden">
+<img alt="Vintage barber shop interior with leather chairs" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Luxurious vintage barbershop interior with leather chairs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrrqhj8AO2tWcEm4xilN1isuN-2EmyozWEYNzRZrKFBkFDh_opAiD58dP4GJUKpoHcrmdiUbS07YxmolpiKCkOsgigdPTEiNvUTxyogCaT173UCCPAN8AFfS9cAr464CDQz6yoh7YNqS8NtowFYERG8xkDJNnud6kE4ZJ7cLKu9wAJVcDnRQwaSLxN2qRgsJ--dxMnQlJonwFxQUwYapSvo-ONrnhL9bw6eLGeP86UirtJWV5R5jMS_4n5SpdzUlR0L1k16ysIz2JT"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div>
+<h3 class="text-white font-serif text-xl">L'Atmosphère</h3>
+<p class="text-primary text-sm mt-1">Notre Salon</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 3: Square -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer">
+<div class="w-full bg-slate-800 aspect-square relative overflow-hidden">
+<img alt="Straight razor shaving foam on face" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Detail of hot towel shave with straight razor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC77hj1281Vy9DzBTCV72iipQXIYbqdxdoTCf2dP9pygEIznCY22jaOXKqKtki30PIQaaVUxyxU1LRUpIoIM-7737ncQgbfSK8jWVOfOC0e5gNN4jaUzqXotqubEBf0VT1S8QCqmHYiyhIimCuzo7j3GT5zORTP65bWFZjMli8NA_hF96bieWVU67h3RU_iPz-dJI0tOChE8GJd5W4-0exYX-gkRYUgz3yWmELGcnXfZwXvkQRe0-sD8wvIcL1PHC6Ltlyc8lncEP1W"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div>
+<h3 class="text-white font-serif text-xl">Rasage à l'Ancienne</h3>
+<p class="text-primary text-sm mt-1">Rituel Complet</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 4: Portrait -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer">
+<div class="w-full bg-slate-800 aspect-[2/3] relative overflow-hidden">
+<img alt="Man with groomed beard looking away" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Styled beard and haircut on male model" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdVjIIX7FfbGrYzPgGbNY5yDM85-BcGQ9jZk9LIrz0ZR9UG5QE3ivbz6sw3J0aEIDPv3V2YAZ7OdXAOVYvC5tQVnebs7iMkpYRBR742yo5L1tlN0zTAEi-bgYI2EiKWoyKf7pmDfdEqSu4aEXBCKhwP24pDbsco2Ylk7Qe7DLC4LHqYsUHXkBl9bT6qQzal9A3fwjmL3HriaGAp67hKhNkDABxbWWdmQkhXhliEcZ4OA6O-CJF6r1n8w6yjvtEFnn_PcDOAHzf-Ck-"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div>
+<h3 class="text-white font-serif text-xl">Taille de Barbe</h3>
+<p class="text-primary text-sm mt-1">Sculpting</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 5: Landscape Wide -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer">
+<div class="w-full bg-slate-800 aspect-[16/10] relative overflow-hidden">
+<img alt="Collection of vintage barber tools on table" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Vintage barber tools arranged on wooden surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEVBRDiz92AePeleoRTbSItxVl_Hs7CY97rxUBbTxzN2YeRXjScQkS8CK3Q-fI2Pjw5IE_5shQshv5RHISF-my4vrqtKYypCKmE1FKlmx3YWbM7GoZuI7_0DqQiNb6ozL1XTM4YqwOKPM9Oyb2gESgDb2zVjdY7RAHSJWnKzuOeNKW8PbmVmazZAaMhFXZIQEMjoGT8ekfAbXEVdqPl-JsVuH1_auerVGKhvhRqIOHmyi-pbsj-FqMa64ZkjjsUQO0RCLne8DxW49i"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div>
+<h3 class="text-white font-serif text-xl">Outils de Précision</h3>
+<p class="text-primary text-sm mt-1">Matériel</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 6: Square -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer">
+<div class="w-full bg-slate-800 aspect-square relative overflow-hidden">
+<img alt="Barber applying product to hair" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Barber styling hair with pomade" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0aZzckaPOqLCyOvKYnMe7Mjfn-nnTRhb6sGCMG4wJbpM9LCwZA6qzoPrPJ8ZSeGtEYwHWLZ_JbrI1dtWw3YoYZKX4WJZ4U6D7poVbxil5fpOjkKxQx2HVdAM2zdy0fSley6DeYb-b_gIrJjmV96efFLzesyiSYAM4PcGHuhjqk_n60PM-vXVNBmvy-VxEFHRePhThwV9yYWZMOzrgBNPXn7mHzvaqcOixfvo96RiFX0SyZpRgwrllWUZyhzhTbksGX2wQk6UcEreq"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div>
+<h3 class="text-white font-serif text-xl">Finitions</h3>
+<p class="text-primary text-sm mt-1">Styling</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 7: Portrait Tall -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer">
+<div class="w-full bg-slate-800 aspect-[3/5] relative overflow-hidden">
+<img alt="Barber chair in dark room spotlight" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Elegant barber chair under dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRNHeFWtlk0DhPG6kVH9YcJqsEvRWkGW544WcCpGB6ENnbtxzUuVOarnzq0aS-pyLJMeUqnmMhN1xMIOnCNhsHJ8j9l8Se_xkg4p7Pg_Sqfhm6FuCFNBRIYrpMR2LIhaNkHmTYDfWcOYy9jlM_gGd8xHmal5jmdu-THejP6kfVRXygW8VK7eGLOzpC23QWzHhl63mCxtH_84UtQBqfuSgyx4ncMAcw83tkRh2lYbt3MTlSHO2L46xYFGoCIoN0HP-jJfVYjcq_04v9"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div>
+<h3 class="text-white font-serif text-xl">Le Fauteuil</h3>
+<p class="text-primary text-sm mt-1">Confort &amp; Luxe</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 8: Landscape -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer">
+<div class="w-full bg-slate-800 aspect-[4/3] relative overflow-hidden">
+<img alt="Close up of fading haircut technique" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up of gradient fade haircut" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmiI_12lQKUBxGVF0LyTeWO4eMiDGXcuP5MTjilK4kqhLKDIaVIJ-62O-Sej7eShv2a-Kfsr0F2OHSyshzTQwBktYWMjbWiarKBqjWliswg6eRXcH-CzX45Gnf4DzYLN7oGBQ37lexRDw2A8QfUmPe6Zu9XdPIFmbtXkrci07bhUBIrQn8qVRgFuIvrZAwy5MnvNoDU8_LCbTrsmsNE_FDF3UB6HmTCWVE-W3mKnCZvkpIvz32-dsLqa0coHWvymEdia0B2vy2ILsE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div>
+<h3 class="text-white font-serif text-xl">Le Dégradé</h3>
+<p class="text-primary text-sm mt-1">Technique</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 9: Square -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer">
+<div class="w-full bg-slate-800 aspect-square relative overflow-hidden">
+<img alt="Beard oil bottle and comb" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Premium beard care products display" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSCoCjVsoBUVTtLM0sdJN2IB0IDOVL9SM35vsEuXlGWWf2OO2euicKdSIndC1XJ38u1VocTYO7WXiJn7UqRDk3fs6F8BEiMoEK3MqKi-jVPFRshqyicsRaSq5YcH-Hg57F0HjDYT6fD9CSIa3ePX3F13qA3ty68fIGenaqczVNcbtLQ6JwaQuVGNsjsabE_HqzhAgWULAjV7hYhwAJBUNIgeSt6tk1rIsz3kh4CwRmwrYAgSPCqVOee1HETwTAvZq_7oAKAeRXZZ0Z"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div>
+<h3 class="text-white font-serif text-xl">Produits</h3>
+<p class="text-primary text-sm mt-1">Soins</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Instagram Section -->
+<section class="mt-20 lg:mt-32">
+<div class="flex flex-col items-center justify-between gap-6 mb-10 text-center">
+<div>
+<h2 class="text-white text-2xl lg:text-3xl font-serif font-bold uppercase tracking-wide mb-2">Suivez-nous sur Instagram</h2>
+<a class="text-primary hover:text-white transition-colors text-lg font-medium" href="#">@barbergeneve</a>
+</div>
+<button class="flex items-center gap-2 px-6 py-2 border border-primary/30 rounded-full text-primary hover:bg-primary hover:text-background-dark transition-all duration-300">
+<span class="material-symbols-outlined text-lg">add_circle</span>
+<span class="text-sm font-bold uppercase tracking-wide">Follow</span>
+</button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2">
+<div class="aspect-square bg-slate-800 rounded-lg overflow-hidden relative group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Instagram post grid barber haircut" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1OM7PIlBB_CD_69AS_Vobfeat3GAC-A46TPgDyh_AIw8DpUCH_Z2guI2M0LPhpjIDiBZ4fIj-eCeBTt3XO_295551dGNxskUfe2OKGvlbX3Toxbo9zGstr5sc0cGcv_eQFqohD3JGffEiJ7VM5TUB56KAZ9AcRTuEsFELC_pnO5uOI02IFCa2TAx46pbg8zapmeXOi-LjdeT69Frzj6ays6TPIU8l1BuoYqFq-qXB8FnOWbzAllM3oLJnUS0PMbmA9B-sFpPr2WoJ"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-white">favorite</span>
+</div>
+</div>
+<div class="aspect-square bg-slate-800 rounded-lg overflow-hidden relative group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Instagram post grid barber tools" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwUWarbCl9EJu1CLvnk5NDtWBdqodY_QiujCGH0G5VlQjTgqHLsH-gpK4QgNacVEjUFpTWSg2Oi_dLYgSPtMitU8L-3gHyuZZQbUrKXDkh45xthiJiIYG55-h1FIbZW-HXiicFV5DRXpqrSOOBoxUpjTQwXVTYaVc8PLbs1TgqjHYQ2WsuLM_ci9kiSRSxN_Gec6j0Vo9x23p11XzIe8EJzLVk11iVCqUFAyCIpPveXPBJesc9_IlwprvJQRZBwRt7mTwtiqkZ3ZOd"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-white">favorite</span>
+</div>
+</div>
+<div class="aspect-square bg-slate-800 rounded-lg overflow-hidden relative group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Instagram post grid shaving cream" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASTW14G4qFfr2ZUi7UDRuUI71SIIeJEUOsO5UD4pi785INhJcB2Xu5sWXtV2iOsyrBihlHNiK1oGg0iGV5WLkwjK9UVJXDoRVLs0_enmPJMBu9m2WoAiyZ9nopijMM93rGl0VZYyl-x1zGrqQ0xuA8Ctfylf2e2haBMqZQAcPUXiTc6chZZmhXj0XSJJf9S_2pxW-r69MO3Ttiaizvw-t_YorFwTvU62t6AVluBf4brnOGVbKUhQvk58X6mQR3DXVIUnBIK86xmQBx"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-white">favorite</span>
+</div>
+</div>
+<div class="aspect-square bg-slate-800 rounded-lg overflow-hidden relative group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Instagram post grid barber pole" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2icI7v7XEDsu7pPkK_HLj6aICrOkYcxCZm6QN90jCDb2oLVUK_YfS1p_BSqzul_wdW-XYuKSzUpuS9i3iXvaSRkA9QvqkwCvelFu7o6lmzgXc_VXcxnWNKqT_R1RY7neTZwjMeBrNHa6PnUl--6yFDJEChZ5JbEd3dpDWPhTG1jPa6Ih-At8kRyzmst4Xw1ThGOs292aCqn5nyv_Sf8laKYzaJVzoC49kHyGCAo0La3dpsc2Ziq7TATmGOkxSIG2GdEiNyMC5arZN"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-white">favorite</span>
+</div>
+</div>
+<div class="aspect-square bg-slate-800 rounded-lg overflow-hidden relative group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Instagram post grid hairstyle side view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtOSTi-gFHPzqDUuI25i7XfDmnrbt6mmy57__C2YSVHxLKqj8No16QO1_6m1-4ZJMO19J1d77osG_3S8t43t8AFYTKWMm8IbxWj0oz_GCHZq0SYQcSxUYO77xScRCu8mWb99v5Gxb4pTLAnDFBGahfNimhBiF5RCRZI18uOyjKVmDseii2ExuJOhj0U0mYM7QZ-wRhaVcuYtKgV7N75uVJJ762SlzztCUTzNMIvN_ztXahAuOF7sjArMC8XegwQ13Y65eJVjrMcnbD"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-white">favorite</span>
+</div>
+</div>
+<div class="aspect-square bg-slate-800 rounded-lg overflow-hidden relative group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Instagram post grid happy client" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuAxcEXz28oOPw-ybhsE_osEpQxTUodR5Z7tyzdZRFtxA0NJrjLx8k7jXm-KQrqhb_IxEF-c4NyNv6ZetS_6mdljVJLVXxJMv6V-HtqM5YM8thJHtk98O1J7XYlSMrXMC2Az9VHyYMANnJTarSToC5W7x_5opPDsaTj41jVqC6BHc1315bGcb6UPPnkf3zKsHpSI14ePaoLxl-TaeHwd-OW_ubqTjQlPxXxtRSwd8vVpFc39d_iJGHBnRsSvlVpmPaG9MN8dgcEtRV"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-white">favorite</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="mt-24 mb-12">
+<div class="relative rounded-2xl overflow-hidden bg-accent-dark px-6 py-20 text-center border border-white/5">
+<!-- Background texture -->
+<div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/black-linen.png')]"></div>
+<div class="relative z-10 flex flex-col items-center gap-6 max-w-2xl mx-auto">
+<span class="text-primary font-medium tracking-widest uppercase text-sm">Prêt pour votre transformation ?</span>
+<h2 class="text-white text-4xl lg:text-5xl font-serif font-black leading-tight">Inspiré? <br/>Réservez Votre Coupe</h2>
+<p class="text-slate-400 text-lg">Nos barbiers experts sont prêts à vous accueillir pour une expérience de soin exceptionnelle.</p>
+<button class="mt-4 flex cursor-pointer items-center justify-center rounded-full h-14 px-10 bg-primary hover:bg-gold-hover transition-colors text-background-dark text-base font-bold uppercase tracking-widest shadow-xl shadow-primary/20 hover:shadow-primary/30 transform hover:-translate-y-1 transition-all duration-300">
+                            Réserver En Ligne
+                        </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#050505] border-t border-white/5 pt-16 pb-8">
+<div class="max-w-[1440px] mx-auto px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<!-- Brand -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-white">
+<span class="material-symbols-outlined text-primary text-3xl">content_cut</span>
+<span class="text-xl font-serif font-bold">Barber Genève</span>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed">
+                            L'excellence du barbier traditionnel au cœur de Genève. Une expérience de luxe pour l'homme moderne.
+                        </p>
+</div>
+<!-- Links -->
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-serif font-bold text-lg">Navigation</h4>
+<div class="flex flex-col gap-2">
+<a class="text-slate-400 hover:text-primary transition-colors text-sm" href="index.html">Accueil</a>
+<a class="text-slate-400 hover:text-primary transition-colors text-sm" href="#">Nos Services</a>
+<a class="text-slate-400 hover:text-primary transition-colors text-sm" href="team.html">L'Équipe</a>
+<a class="text-primary text-sm font-medium" href="gallery.html">Galerie</a>
+<a class="text-slate-400 hover:text-primary transition-colors text-sm" href="contact.html">Contact</a>
+</div>
+</div>
+<!-- Hours -->
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-serif font-bold text-lg">Horaires</h4>
+<div class="flex flex-col gap-2 text-sm text-slate-400">
+<p class="flex justify-between"><span>Lun - Ven:</span> <span class="text-white">09:00 - 20:00</span></p>
+<p class="flex justify-between"><span>Samedi:</span> <span class="text-white">09:00 - 18:00</span></p>
+<p class="flex justify-between"><span>Dimanche:</span> <span class="text-primary">Fermé</span></p>
+</div>
+</div>
+<!-- Contact -->
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-serif font-bold text-lg">Contact</h4>
+<div class="flex flex-col gap-3 text-sm text-slate-400">
+<a class="flex items-center gap-3 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-primary text-lg">location_on</span>
+                                Rue du Rhône 42, 1204 Genève
+                            </a>
+<a class="flex items-center gap-3 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-primary text-lg">call</span>
+                                +41 22 123 45 67
+                            </a>
+<a class="flex items-center gap-3 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-primary text-lg">mail</span>
+                                hello@barbergeneve.ch
+                            </a>
+</div>
+</div>
+</div>
+<div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-600 text-xs">© 2024 Barber Genève. Tous droits réservés.</p>
+<div class="flex gap-4">
+<a class="text-slate-600 hover:text-white transition-colors text-xs" href="#">Mentions Légales</a>
+<a class="text-slate-600 hover:text-white transition-colors text-xs" href="#">Confidentialité</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

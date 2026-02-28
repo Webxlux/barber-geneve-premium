@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Barber Genève - Services &amp; Pricing</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c8a96f",
+                        "primary-hover": "#b0935e",
+                        "background-dark": "#0a0a0a",
+                        "card-dark": "#141414",
+                        "text-light": "#f5f5f0",
+                        "text-muted": "#a3a3a3",
+                    },
+                    fontFamily: {
+                        "sans": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"],
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-dark text-text-light font-sans antialiased overflow-x-hidden">
+<!-- Sticky Navigation -->
+<nav class="sticky top-0 z-50 w-full bg-background-dark/95 backdrop-blur border-b border-[#24221e]">
+<div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">content_cut</span>
+<h2 class="text-text-light text-2xl font-serif font-bold tracking-tight">Barber Genève</h2>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-text-light/80 hover:text-primary transition-colors text-sm font-medium uppercase tracking-wider" href="services.html">Services</a>
+<a class="text-text-light/80 hover:text-primary transition-colors text-sm font-medium uppercase tracking-wider" href="team.html">L'Équipe</a>
+<a class="text-text-light/80 hover:text-primary transition-colors text-sm font-medium uppercase tracking-wider" href="gallery.html">Galerie</a>
+<a class="text-text-light/80 hover:text-primary transition-colors text-sm font-medium uppercase tracking-wider" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center">
+<button class="bg-primary hover:bg-primary-hover text-[#0a0a0a] px-6 py-2.5 rounded-sm text-sm font-bold uppercase tracking-widest transition-all">
+                    Réserver
+                </button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative w-full h-[50vh] min-h-[400px] flex flex-col items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0 bg-cover bg-center" data-alt="Dark moody barber tools and leather chair background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAG0ma0gWRYd9Xih4ivCldOt4wQbMWaEgFG4_gxDAOA5j1zbQiOAONidHp0KuaufX_VNV1I8RmHP_CbBE_VcikXYO74kxAFUqWp1ekZWmPb7XxAh53B3-xSgQQFnhzG9vkD-ChMntPWHZNe_x1P0lC4YCEmQpa94pOudDnOkc__OyE0MwrGiATvW9q76ch0LDEbaRfK5UkF4tWS5d4h6x1iOKGGoygnBt_eRCLqOO1iR98ocHPLkuqmHlbMF7waWipA0w1LvUD0t84U');"></div>
+<div class="absolute inset-0 bg-black/70 z-10"></div>
+<div class="relative z-20 flex flex-col items-center text-center px-4 animate-fade-in-up">
+<span class="text-primary text-sm font-bold tracking-[0.2em] uppercase mb-4">Experience Luxury Grooming</span>
+<h1 class="text-5xl md:text-7xl font-serif font-bold text-text-light mb-6">NOS SERVICES</h1>
+<div class="w-24 h-1 bg-primary"></div>
+</div>
+</header>
+<!-- Pricing Grid -->
+<section class="max-w-7xl mx-auto px-4 py-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Column 1: Coupe & Coiffure -->
+<div class="bg-card-dark border border-[#2a2a2a] relative group hover:border-primary/30 transition-colors duration-300">
+<div class="absolute top-0 left-0 w-full h-1 bg-primary"></div>
+<div class="p-8">
+<div class="flex flex-col items-center mb-8">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">content_cut</span>
+<h3 class="text-2xl font-serif text-text-light text-center">COUPE &amp; COIFFURE</h3>
+</div>
+<ul class="space-y-6">
+<li class="flex flex-col border-b border-[#2a2a2a] pb-4 last:border-0">
+<div class="flex justify-between items-baseline w-full mb-1">
+<span class="text-lg font-medium text-text-light">Coupe Classique</span>
+<span class="text-primary font-bold text-lg">CHF 60</span>
+</div>
+<div class="flex justify-between items-center text-sm text-text-muted">
+<span>30 min</span>
+<button class="text-xs uppercase tracking-wider hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">Réserver</button>
+</div>
+</li>
+<li class="flex flex-col border-b border-[#2a2a2a] pb-4 last:border-0">
+<div class="flex justify-between items-baseline w-full mb-1">
+<span class="text-lg font-medium text-text-light">Coupe Tondeuse</span>
+<span class="text-primary font-bold text-lg">CHF 45</span>
+</div>
+<div class="flex justify-between items-center text-sm text-text-muted">
+<span>20 min</span>
+<button class="text-xs uppercase tracking-wider hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">Réserver</button>
+</div>
+</li>
+<li class="flex flex-col border-b border-[#2a2a2a] pb-4 last:border-0">
+<div class="flex justify-between items-baseline w-full mb-1">
+<span class="text-lg font-medium text-text-light">Coupe Enfant</span>
+<span class="text-primary font-bold text-lg">CHF 40</span>
+</div>
+<div class="flex justify-between items-center text-sm text-text-muted">
+<span>30 min • -12 ans</span>
+<button class="text-xs uppercase tracking-wider hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">Réserver</button>
+</div>
+</li>
+<li class="flex flex-col border-b border-[#2a2a2a] pb-4 last:border-0">
+<div class="flex justify-between items-baseline w-full mb-1">
+<span class="text-lg font-medium text-text-light">Redesign Complet</span>
+<span class="text-primary font-bold text-lg">CHF 80</span>
+</div>
+<div class="flex justify-between items-center text-sm text-text-muted">
+<span>60 min • Conseil Visagiste</span>
+<button class="text-xs uppercase tracking-wider hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">Réserver</button>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<!-- Column 2: Rasage & Barbe -->
+<div class="bg-card-dark border border-[#2a2a2a] relative group hover:border-primary/30 transition-colors duration-300">
+<div class="absolute top-0 left-0 w-full h-1 bg-primary"></div>
+<div class="p-8">
+<div class="flex flex-col items-center mb-8">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">face</span>
+<h3 class="text-2xl font-serif text-text-light text-center">RASAGE &amp; BARBE</h3>
+</div>
+<ul class="space-y-6">
+<li class="flex flex-col border-b border-[#2a2a2a] pb-4 last:border-0">
+<div class="flex justify-between items-baseline w-full mb-1">
+<span class="text-lg font-medium text-text-light">Taille de Barbe</span>
+<span class="text-primary font-bold text-lg">CHF 40</span>
+</div>
+<div class="flex justify-between items-center text-sm text-text-muted">
+<span>30 min • Avec ciseaux</span>
+<button class="text-xs uppercase tracking-wider hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">Réserver</button>
+</div>
+</li>
+<li class="flex flex-col border-b border-[#2a2a2a] pb-4 last:border-0">
+<div class="flex justify-between items-baseline w-full mb-1">
+<span class="text-lg font-medium text-text-light">Rasage à l'Ancienne</span>
+<span class="text-primary font-bold text-lg">CHF 55</span>
+</div>
+<div class="flex justify-between items-center text-sm text-text-muted">
+<span>45 min • Serviette Chaude</span>
+<button class="text-xs uppercase tracking-wider hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">Réserver</button>
+</div>
+</li>
+<li class="flex flex-col border-b border-[#2a2a2a] pb-4 last:border-0">
+<div class="flex justify-between items-baseline w-full mb-1">
+<span class="text-lg font-medium text-text-light">Barbe Express</span>
+<span class="text-primary font-bold text-lg">CHF 30</span>
+</div>
+<div class="flex justify-between items-center text-sm text-text-muted">
+<span>15 min • Contours Tondeuse</span>
+<button class="text-xs uppercase tracking-wider hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">Réserver</button>
+</div>
+</li>
+<li class="flex flex-col border-b border-[#2a2a2a] pb-4 last:border-0">
+<div class="flex justify-between items-baseline w-full mb-1">
+<span class="text-lg font-medium text-text-light">Coloration Barbe</span>
+<span class="text-primary font-bold text-lg">CHF 45</span>
+</div>
+<div class="flex justify-between items-center text-sm text-text-muted">
+<span>30 min • Camouflage gris</span>
+<button class="text-xs uppercase tracking-wider hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">Réserver</button>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<!-- Column 3: Soins & Premium -->
+<div class="bg-card-dark border border-[#2a2a2a] relative group hover:border-primary/30 transition-colors duration-300">
+<div class="absolute top-0 left-0 w-full h-1 bg-primary"></div>
+<div class="p-8">
+<div class="flex flex-col items-center mb-8">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">diamond</span>
+<h3 class="text-2xl font-serif text-text-light text-center">SOINS &amp; PREMIUM</h3>
+</div>
+<ul class="space-y-6">
+<li class="flex flex-col border-b border-[#2a2a2a] pb-4 last:border-0">
+<div class="flex justify-between items-baseline w-full mb-1">
+<span class="text-lg font-medium text-text-light">Combo Royal</span>
+<span class="text-primary font-bold text-lg">CHF 110</span>
+</div>
+<div class="flex justify-between items-center text-sm text-text-muted">
+<span>75 min • Coupe + Rasage</span>
+<button class="text-xs uppercase tracking-wider hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">Réserver</button>
+</div>
+</li>
+<li class="flex flex-col border-b border-[#2a2a2a] pb-4 last:border-0">
+<div class="flex justify-between items-baseline w-full mb-1">
+<span class="text-lg font-medium text-text-light">Soin Visage Black Mask</span>
+<span class="text-primary font-bold text-lg">CHF 35</span>
+</div>
+<div class="flex justify-between items-center text-sm text-text-muted">
+<span>20 min • Purification</span>
+<button class="text-xs uppercase tracking-wider hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">Réserver</button>
+</div>
+</li>
+<li class="flex flex-col border-b border-[#2a2a2a] pb-4 last:border-0">
+<div class="flex justify-between items-baseline w-full mb-1">
+<span class="text-lg font-medium text-text-light">Épilation Cire</span>
+<span class="text-primary font-bold text-lg">CHF 15</span>
+</div>
+<div class="flex justify-between items-center text-sm text-text-muted">
+<span>10 min • Oreilles/Nez/Sourcils</span>
+<button class="text-xs uppercase tracking-wider hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">Réserver</button>
+</div>
+</li>
+<li class="flex flex-col border-b border-[#2a2a2a] pb-4 last:border-0">
+<div class="flex justify-between items-baseline w-full mb-1">
+<span class="text-lg font-medium text-text-light">Le Geneva Signature</span>
+<span class="text-primary font-bold text-lg">CHF 150</span>
+</div>
+<div class="flex justify-between items-center text-sm text-text-muted">
+<span>90 min • Coupe, Rasage, Soin &amp; Massage</span>
+<button class="text-xs uppercase tracking-wider hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">Réserver</button>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="w-full bg-[#0f0f0f] py-20">
+<div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<!-- Image Side -->
+<div class="relative h-[500px] w-full rounded-sm overflow-hidden group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Vintage barber tools scissors and razor on dark wood" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBzlf3uqQv4AXNVstOsgj6Eyxt44RK2eHKL5UzJqEEy36of-ZiGGaA5Opn1rkuTEqPZb8U1k2nNvDba0XXmAwuhnbhOUDyKgA_IhpKI5-hKhh_oRZ2WlMI3y0Ue3V03gNgbKVg8vdrcawedkaWvTDqjjcu9Iz_iZEBXAgHvUiNjMjPmiblx9UC36sOD19JQ5m29txAXbCKsQPH_3xCKIWgLt1q4poewG17nVhoZw2ArjJtgZ5xrdZTHnYGrdShyYkijyx0K7sLffGSY');"></div>
+<div class="absolute inset-0 bg-black/20"></div>
+<!-- Decorative Border -->
+<div class="absolute top-4 left-4 right-4 bottom-4 border border-primary/30 pointer-events-none"></div>
+</div>
+<!-- Content Side -->
+<div class="flex flex-col justify-center gap-8">
+<div>
+<span class="text-primary text-sm font-bold tracking-[0.2em] uppercase mb-2 block">Savoir-Faire</span>
+<h2 class="text-4xl lg:text-5xl font-serif text-text-light mb-6 leading-tight">L'EXPÉRIENCE BARBER GENÈVE</h2>
+<p class="text-text-muted leading-relaxed text-lg font-light">
+                        Discover the art of traditional barbering combined with modern luxury. Our master barbers are dedicated to providing you with an exceptional grooming experience in a relaxed, gentleman's club atmosphere.
+                    </p>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-text-light text-lg">Barbiers Maîtres certifiés</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-text-light text-lg">Produits de soins premium</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-text-light text-lg">Boisson offerte &amp; Wifi</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-text-light text-lg">Ambiance lounge privée</span>
+</div>
+</div>
+<div class="pt-4">
+<a class="inline-flex items-center gap-2 text-primary hover:text-text-light transition-colors uppercase tracking-widest text-sm font-bold group" href="#">
+                        En savoir plus sur l'équipe
+                        <span class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking CTA -->
+<section class="relative py-24 px-4 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-r from-[#1a1a1a] to-[#0a0a0a]"></div>
+<div class="absolute inset-0 opacity-10 bg-[radial-gradient(#c8a96f_1px,transparent_1px)] [background-size:20px_20px]"></div>
+<div class="relative z-10 max-w-4xl mx-auto text-center flex flex-col items-center gap-8">
+<h2 class="text-4xl md:text-6xl font-serif text-text-light">Prêt à vous transformer?</h2>
+<p class="text-text-muted text-lg max-w-xl mx-auto">Réservez votre créneau dès maintenant et profitez d'un moment de détente unique au cœur de Genève.</p>
+<button class="bg-primary hover:bg-primary-hover text-[#0a0a0a] px-10 py-4 rounded-sm text-base font-bold uppercase tracking-widest transition-all hover:scale-105 shadow-[0_0_20px_rgba(200,169,111,0.2)]">
+                Réserver en ligne
+            </button>
+<div class="flex items-center gap-2 text-text-muted mt-4">
+<span class="material-symbols-outlined text-primary text-sm">phone</span>
+<span class="text-sm tracking-wide">+41 22 123 45 67</span>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#050505] border-t border-[#24221e] pt-16 pb-8">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<!-- Brand -->
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary text-2xl">content_cut</span>
+<h3 class="text-xl font-serif font-bold text-text-light">Barber Genève</h3>
+</div>
+<p class="text-text-muted text-sm leading-relaxed mb-6">
+                        L'élégance masculine à la genevoise. Tradition, expertise et modernité depuis 2015.
+                    </p>
+<div class="flex gap-4">
+<!-- Social Icons (using text representation for simplicity with material icons or similar approach) -->
+<a class="w-10 h-10 rounded-full border border-[#333] flex items-center justify-center text-text-muted hover:text-primary hover:border-primary transition-colors" href="#">
+<svg aria-hidden="true" class="w-4 h-4" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full border border-[#333] flex items-center justify-center text-text-muted hover:text-primary hover:border-primary transition-colors" href="#">
+<svg aria-hidden="true" class="w-4 h-4" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772 4.902 4.902 0 011.772-1.153c.636-.247 1.363-.416 2.427-.465 1.067-.047 1.409-.06 3.809-.063zm1.679 2.253C11.332 4.253 11.025 4.25 8.783 4.25c-2.428 0-2.748.01-3.66.052-.947.044-1.46.208-1.802.341-.453.176-.775.385-1.115.725-.34.34-.55.662-.725 1.115-.133.342-.297.855-.341 1.802-.042.912-.052 1.232-.052 3.66 0 2.428.01 2.748.052 3.66.044.947.208 1.46.341 1.802.176.453.385.775.725 1.115.34.34.662.55 1.115.725.342.133.855.297 1.802.341.912.042 1.232.052 3.66.052 2.428 0 2.748-.01 3.66-.052.947-.044 1.46-.208 1.802-.341.453-.176.775-.385 1.115-.725.34-.34.55-.662.725-1.115.133-.342.297-.855.341-1.802.042-.912.052-1.232.052-3.66 0-2.428-.01-2.748-.052-3.66-.044-.947-.208-1.46-.341-1.802-.176-.453-.385-.775-.725-1.115-.34-.34-.662-.55-1.115-.725-.342-.133-.855-.297-1.802-.341-.926-.042-1.242-.052-3.682-.052zm-1.657 4.192a3.818 3.818 0 110 7.636 3.818 3.818 0 010-7.636zm0 1.936a1.882 1.882 0 100 3.764 1.882 1.882 0 000-3.764zm5.85-4.477a1.291 1.291 0 11-2.582 0 1.291 1.291 0 012.582 0z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</div>
+<!-- Quick Links -->
+<div>
+<h4 class="text-text-light font-bold uppercase tracking-wider text-sm mb-6">Navigation</h4>
+<ul class="space-y-3">
+<li><a class="text-text-muted hover:text-primary transition-colors text-sm" href="index.html">Accueil</a></li>
+<li><a class="text-text-muted hover:text-primary transition-colors text-sm" href="services.html">Services</a></li>
+<li><a class="text-text-muted hover:text-primary transition-colors text-sm" href="team.html">L'Équipe</a></li>
+<li><a class="text-text-muted hover:text-primary transition-colors text-sm" href="contact.html">Réservation</a></li>
+</ul>
+</div>
+<!-- Hours -->
+<div>
+<h4 class="text-text-light font-bold uppercase tracking-wider text-sm mb-6">Horaires</h4>
+<ul class="space-y-3">
+<li class="flex justify-between text-sm text-text-muted">
+<span>Lun - Ven</span>
+<span>09:00 - 20:00</span>
+</li>
+<li class="flex justify-between text-sm text-text-muted">
+<span>Samedi</span>
+<span>09:00 - 18:00</span>
+</li>
+<li class="flex justify-between text-sm text-text-muted">
+<span>Dimanche</span>
+<span class="text-primary">Fermé</span>
+</li>
+</ul>
+</div>
+<!-- Contact -->
+<div>
+<h4 class="text-text-light font-bold uppercase tracking-wider text-sm mb-6">Contact</h4>
+<ul class="space-y-3">
+<li class="flex items-start gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined text-primary text-base mt-0.5">location_on</span>
+<span>Rue du Rhône 42,<br/>1204 Genève</span>
+</li>
+<li class="flex items-center gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined text-primary text-base">mail</span>
+<a class="hover:text-primary transition-colors" href="mailto:info@barbergeneve.ch">info@barbergeneve.ch</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-[#24221e] pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-text-muted text-xs">© 2023 Barber Genève. Tous droits réservés.</p>
+<div class="flex gap-6">
+<a class="text-text-muted text-xs hover:text-primary" href="#">Mentions Légales</a>
+<a class="text-text-muted text-xs hover:text-primary" href="#">Politique de Confidentialité</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
